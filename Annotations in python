@@ -7,3 +7,24 @@ comments are also useful to test lines of code / troubleshoot for example:
 else:
     for movie in movies[genreInput.lower().strip()]:
         print(movie)
+
+You can create variables various labels for example
+Name = "Jane" #Note that spaces aren't too important
+Age = 23
+Height = 7.5
+
+What if you want to know what type of variables you created? Use the type() function...
+Name = "Jane"
+type(Name)
+print(type(Name))
+<class 'str'>
+
+Age = 23
+type(Age)
+print(type(Age))
+<class 'int'>
+
+Height = 7.5
+type(Height)
+print(type(Height)
+<class 'float'>
