@@ -1,0 +1,4 @@
+To make comments use "#" for example:
+s = "hello" # s is a variable and "hello" is a string, changing the contents of the string will redefine the variable s
+
+
