@@ -1,0 +1,74 @@
+# In python you start with a 0 instead of 1. This can be applied to a string of characters, a word in a list and more.
+
+# For example, I want the second word in the following list:
+CookieIngredients = ["Sugar", "Flour", "Eggs", "Butter"]
+print(CookieIngredients[2])
+Eggs #Again, since python starts with 0, Eggs is returned instead of Flour
+
+# Now, what if I want an ingredient at the end or towards the end of a list? You would use a negative number starting with -1
+
+# For example:
+CookieIngredients = ["Sugar", "Flour", "Eggs", "Butter"]
+print(CookieIngredients[-1])
+Butter
+
+# Lets try finding a character within a string now...
+
+DnaMotif = "GATATATGCATATACTT"
+print(DnaMotif[6])
+T
+
+# and now going backwards...
+
+DnaMotif = "GATATATGCATATACTT"
+print(DnaMotif[-10])
+G
+
+
+# The string methods below can be useful
+
+# Method 1 - .upper() and .lower() can be looped into code to overcome case sensitvity 
+"a".upper()     
+print("a".upper())
+A
+
+"A".lower()
+print("A".lower())
+a
+
+# Method 2 - .strip() can be used to remove a space from a string 
+
+" a ".strip() 
+print(" a ".strip())
+a
+
+# Method 3 - .replace() to replace a an entire string or part of a string
+c = "cat".replace("at", "an")
+print(c)
+can
+
+d = "123".replace("1", "3")
+print(d)
+323
+
+# Method 4 - .join() can join strings togther, however, whatever you place infront of .join() can determine your output 
+For example:
+c = "cat".replace("at", "an")
+
+d = "123".replace("1", "3")
+
+t = "".join([c,d]) # no space so the two strings are next to each other 
+print(t)
+can323
+
+t = " ".join([c,d]) # adding a space in the quotation marks gives you 
+print(t)
+can 323
+
+t = str.join(c,d) # this would add your first string within your second string because it's not a list of strings 
+print(t)
+3can2can3
+
+# An example a combination of these methods that have helped with a previous project of ours would be:
+#  print(random.choice(movies[genreInput.lower().strip()]))
+
