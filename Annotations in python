@@ -1,4 +1,9 @@
 To make comments use "#" for example:
 s = "hello" # s is a variable and "hello" is a string, changing the contents of the string will redefine the variable s
 
-
+comments are also useful to test lines of code / troubleshoot for example: 
+#for movie in movies[genreInput.strip()]: 
+#The line above doesn't account for case sensitve inputs
+else:
+    for movie in movies[genreInput.lower().strip()]:
+        print(movie)
