@@ -4,10 +4,12 @@ Is the default command-line interpreter in most Linux systems
 Basic Commands!
   mkdir = creates a new 
   cd = change directory (moves into a new folder, by moving up one level)
-  cat = view file -> 
+  cd ~ = takes you back to your home directory 
+  cat <file_name> = view file -> 
   rm = removes a file 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   
 Tips! 
   In order to save time use the Tab key to fill out the name of a folder or directory you are trying to access 
-  You can use Nano to create scripts 
+  You can use Nano to create scripts that you will use 
+
