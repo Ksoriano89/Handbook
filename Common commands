@@ -1,0 +1,36 @@
+Here are some common commands in R and what they do.
+
+View()
+  shows the data set in a spreadsheet looking format in another tab. 
+
+read.csv()
+  reads the csv file 
+
+help()
+  within the (), input what you would like to search up. 
+
+plot()
+  creates a lot given the parameters that are written in the (). 
+
+object.name <- thing
+ <- is how you would assign a name to a file or action in order to call it again later. 
+
+head()
+  shows the first 10 rows of a table 
+
+x <- 1-5; 1+1
+  ; allows you to compute several expressions at the same time 
+
+data.frame 
+  creates a data frame 
+
+str()
+  displays what type of data is in (), ex integer, string, tuple, etc. 
+
+& 
+  the "and" function 
+
+| 
+  the "or" function 
+
+
