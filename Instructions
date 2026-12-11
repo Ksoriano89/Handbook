@@ -1,7 +1,11 @@
+What is bash/linux?
+Is the default command-line interpreter in most Linux systems 
+
 Basic Commands!
   mkdir = creates a new 
-  cd = change directory -> moves into a new folder, by moving up one level
+  cd = change directory (moves into a new folder, by moving up one level)
   cat = view file -> 
+  rm = removes a file 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   
 Tips! 
