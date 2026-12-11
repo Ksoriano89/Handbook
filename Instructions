@@ -1,7 +1,9 @@
-Basic Commands:
-  cd = change directory -> 
+Basic Commands!
+  mkdir = creates a new 
+  cd = change directory -> moves into a new folder, by moving up one level
   cat = view file -> 
+  ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   
-Tips: 
-  In order to save time use the Tab key to fill out 
+Tips! 
+  In order to save time use the Tab key to fill out the name of a folder or directory you are trying to access 
   You can use Nano to create scripts 
