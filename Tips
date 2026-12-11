@@ -1,0 +1,18 @@
+Some tips on how to code with R 
+
+Always start your code with library() 
+  ex: 
+    library(tidyverse) 
+This would allow your program to automatically load all of the packages needed to execute your code without you having to manually load them individually. 
+
+At the beginning of your file, make sure to have a title and a output file type.  
+  ex:
+    ---
+    title: "tree"
+    output: pdf_document
+    ---
+This will title your code file and when you knit the code, it will input the code into the file of your choice. 
+
+Intendation is not as important in R as it is in Python. 
+
+
