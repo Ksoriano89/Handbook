@@ -5,9 +5,12 @@ Basic Commands!
   mkdir = creates a new 
   cd = change directory (moves into a new folder, by moving up one level)
   cd ~ = takes you back to your home directory 
-  cat <file_name> = view file -> 
+  cp -r = to copy a directory all of it's content 
+  cat <file_name> = view the contents of the file
   rm = removes a file 
+  rmdir = removes a directory 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
+  
   
 Tips! 
   In order to save time use the Tab key to fill out the name of a folder or directory you are trying to access 
