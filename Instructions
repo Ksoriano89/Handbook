@@ -1,5 +1,5 @@
 What is bash/linux?
-Is the default command-line interpreter in most Linux systems. It is used as a way to communicate between the person and the operating sy
+Is the default command-line interpreter in most Linux systems. It is used as a way to communicate between the person and the operating system (text based commands or automated scripts --> actions done by computer)
 
 Basic Commands!
   mkdir = creates a new directory 
@@ -10,7 +10,7 @@ Basic Commands!
   rm = removes a file 
   rmdir = removes a directory 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
-  
+  pwd. = 
   
   
 Tips! 
@@ -23,4 +23,4 @@ Tips!
               echo " Your Text Here! "
     Save file by using CTRL + O 
     You can confirm the file name using Enter: confirm filename
-Press CTRL + X: exit nano
+    Exit nano editor Press CTRL + X 
