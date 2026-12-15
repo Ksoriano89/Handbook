@@ -8,6 +8,7 @@ Basic Commands!
   cp -r = to copy a directory all of it's content 
   cp <source> <destination> = copies files 
   cat <file_name> = view the contents of the file
+  
   rm = removes a file 
   rmdir = removes a directory 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
