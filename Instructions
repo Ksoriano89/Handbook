@@ -1,8 +1,8 @@
 What is bash/linux?
-Is the default command-line interpreter in most Linux systems 
+Is the default command-line interpreter in most Linux systems. It is used as a way to communicate between the person and the operating sy
 
 Basic Commands!
-  mkdir = creates a new 
+  mkdir = creates a new directory 
   cd = change directory (moves into a new folder, by moving up one level)
   cd ~ = takes you back to your home directory 
   cp -r = to copy a directory all of it's content 
@@ -12,7 +12,15 @@ Basic Commands!
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   
   
+  
 Tips! 
   In order to save time use the Tab key to fill out the name of a folder or directory you are trying to access 
-  You can use Nano to create scripts that you will use/edit multiple times 
   Instead of going line by line you can use the shortcuts Ctrl + A or Ctrl + E to go to the beginning or end of a document 
+  You can use Nano to create scripts that you will use/edit multiple times 
+  Creating a script file (nano file)
+    - Use the command nano.File_title.sh 
+    - Add the #!/bin/bash            command to the file 
+              echo " Your Text Here! "
+    Save file by using CTRL + O 
+    You can confirm the file name using Enter: confirm filename
+Press CTRL + X: exit nano
