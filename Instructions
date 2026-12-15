@@ -7,10 +7,11 @@ Basic Commands!
   cd ~ = takes you back to your home directory 
   cp -r = to copy a directory all of it's content 
   cp <source> <destination> = copies files 
-  cat <file_name> = view the contents of the file
-  
+  cat <file_name> = view the contents of the file 
   rm = removes a file 
+  rm - r <folder> = deletes a directory and the contents 
   rmdir = removes a directory 
+  grep "<pattern>" <file> = searches for matching texts strings within files 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   pwd. = prints working directory and shows you the current folder path 
   
@@ -26,3 +27,4 @@ Tips!
     Save file by using CTRL + O 
     You can confirm the file name using Enter: confirm filename
     Exit nano editor Press CTRL + X 
+  If you only want to see the last part of a file you can use the command $ tail -n (# of lines) [name_of_file]
