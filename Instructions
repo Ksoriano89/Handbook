@@ -15,7 +15,6 @@ Basic Commands!
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
   pwd. = prints working directory and shows you the current folder path 
   
-  
 Tips! 
   In order to save time use the Tab key to fill out the name of a folder or directory you are trying to access 
   Instead of going line by line you can use the shortcuts Ctrl + A or Ctrl + E to go to the beginning or end of a document 
@@ -28,3 +27,4 @@ Tips!
     You can confirm the file name using Enter: confirm filename
     Exit nano editor Press CTRL + X 
   If you only want to see the last part of a file you can use the command $ tail -n (# of lines) [name_of_file]
+If you want to make parsing data files more effective use the awk command - this command is able to analyze, filter, and change data included such as logs, CSV files, and command output
