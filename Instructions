@@ -6,6 +6,7 @@ Basic Commands!
   cd = change directory (moves into a new folder, by moving up one level)
   cd ~ = takes you back to your home directory 
   cp -r = to copy a directory all of it's content 
+  cp <source> <destination> = copies files 
   cat <file_name> = view the contents of the file
   rm = removes a file 
   rmdir = removes a directory 
