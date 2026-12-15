@@ -10,7 +10,7 @@ Basic Commands!
   rm = removes a file 
   rmdir = removes a directory 
   ls = list contents -> you can view the list of contents (files and folders) in the current directory 
-  pwd. = 
+  pwd. = prints working directory and shows you the current folder path 
   
   
 Tips! 
